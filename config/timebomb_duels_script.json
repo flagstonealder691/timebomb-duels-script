@@ -1,0 +1,7 @@
+{
+  "package": "timebomb-duels-script",
+  "target": "Timebomb Duels",
+  "version": "v3.8.0",
+  "arch": "x86_64",
+  "salt": "3d3295"
+}
